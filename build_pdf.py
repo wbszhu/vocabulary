@@ -286,7 +286,7 @@ def card(w):
 
 def main():
     words = json.loads((HERE / "words.json").read_text(encoding="utf-8"))
-    body = "\n".join(card(w) for w in words)
+    body = "\n".join(card(w) for w in reversed(words))  # newest first
     page = (
         '<!doctype html><html lang="zh"><head><meta charset="utf-8">'
         '<meta name="viewport" content="width=device-width, initial-scale=1">'
