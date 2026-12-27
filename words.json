@@ -32,5 +32,19 @@
     "image_credit": "lewisha1990 / Wikimedia Commons, CC BY 2.0",
     "image_source": "https://commons.wikimedia.org/wiki/File:LAUSD_Superintendent_office_sign,_2009.jpg",
     "date": "2026-12-27"
+  },
+  {
+    "word": "gulch",
+    "ipa": "/ɡʌltʃ/",
+    "pos": "n.",
+    "meaning": "（陡而窄的）峡谷；冲沟。通常由急流冲刷而成，谷底常有溪流",
+    "example": "The trail drops into a narrow gulch and follows the creek for a mile.",
+    "example_zh": "小路下到一条狭窄的峡谷里，沿着小溪延伸一英里。",
+    "note": "主要是美式英语，常见于美国西部的地名和徒步路线名。规模上 gully（小冲沟）最小，gulch 与 ravine 相近，canyon 最大；界限并不严格。",
+    "image": "images/gulch.jpg",
+    "image_caption": "美国亚利桑那州的 Snake Gulch：两侧陡坡夹出的窄谷",
+    "image_credit": "Kaibab National Forest / Wikimedia Commons, CC BY-SA 2.0",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Trails_%E2%80%93_Kanab_Creek_Wilderness_Trail_-_Snake_Gulch_2017_(29374764118).jpg",
+    "date": "2026-12-27"
   }
 ]
