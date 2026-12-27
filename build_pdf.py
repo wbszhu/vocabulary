@@ -268,7 +268,7 @@ def card(w):
     if w.get("origin"):
         origin = f'<div class="origin"><span class="tag">已知词 → 新用法</span>{e(w["origin"])}</div>'
     sentence = w.get("source") or w.get("example") or w.get("phrase") or w["word"]
-    marked = re.sub(rf"\b({re.escape(e(w['word']))})\b", r"<mark>\1</mark>", e(sentence), flags=re.I)
+    marked = re.sub(rf"\b({re.escape(e(w['word']))}(?:e?s)?)\b", r"<mark>\1</mark>", e(sentence), flags=re.I)
     prompt = (
         f'<div class="prompt"><div class="q">这里的 <b>{e(w["word"])}</b> 是什么意思？</div>'
         f'<div class="sent">{marked}</div></div>'

@@ -97,5 +97,22 @@
     "image_credit": "作者不详 / Wikimedia Commons, Public domain",
     "image_source": "https://commons.wikimedia.org/wiki/File:1850_Woman_and_Men_in_California_Gold_Rush.jpg",
     "date": "2026-12-27"
+  },
+  {
+    "word": "refugee",
+    "phrase": "refugee camp",
+    "origin": "refuge（避难所、庇护）+ -ee（……的人）= 寻求庇护的人。同类词：employee、trainee。",
+    "ipa": "/ˌrefjuˈdʒiː/",
+    "pos": "n.",
+    "meaning": "难民：因战争、迫害或灾害被迫逃离家园的人",
+    "phrase_meaning": "难民营",
+    "example": "Thousands of refugees crossed the border to escape the fighting.",
+    "example_zh": "成千上万的难民越过边境以躲避战火。",
+    "note": "重音在最后一个音节 -gee 上。复数 refugees。",
+    "image": "images/refugee.jpg",
+    "image_caption": "约旦的 Za'atri 难民营（2013 年），收容叙利亚难民",
+    "image_credit": "U.S. Department of State / Wikimedia Commons, Public domain",
+    "image_source": "https://commons.wikimedia.org/wiki/File:An_Aerial_View_of_the_Za%27atri_Refugee_Camp.jpg",
+    "date": "2026-12-27"
   }
 ]
