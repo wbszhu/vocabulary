@@ -46,5 +46,22 @@
     "image_credit": "Kaibab National Forest / Wikimedia Commons, CC BY-SA 2.0",
     "image_source": "https://commons.wikimedia.org/wiki/File:Trails_%E2%80%93_Kanab_Creek_Wilderness_Trail_-_Snake_Gulch_2017_(29374764118).jpg",
     "date": "2026-12-27"
+  },
+  {
+    "word": "steer",
+    "phrase": "steer clear of",
+    "origin": "动词 steer（驾驶、掌舵，如 steering wheel 方向盘）和名词 steer（阉公牛）同形，但词源不同，不是引申关系，需要分开记。",
+    "ipa": "/stɪr/",
+    "pos": "n. / v.",
+    "meaning": "n. 阉公牛（为产肉而饲养的阉割公牛）；v. 驾驶，掌舵；引导，把……引向",
+    "phrase_meaning": "避开，躲着",
+    "example": "The rancher loaded the last steer onto the truck.",
+    "example_zh": "牧场主把最后一头阉公牛赶上了卡车。",
+    "note": "动词引申义例：She steered the conversation away from politics.（她把话题从政治上引开了。）名词常见于牧场、牛仔竞技（steer wrestling 摔牛）语境。a bum steer：美式口语，错误的建议或指引。",
+    "image": "images/steer.jpg",
+    "image_caption": "一头得克萨斯长角牛 steer",
+    "image_credit": "Clinton & Charles Robertson / Wikimedia Commons, CC BY 2.0",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Texas_Longhorn_Steer_Rocksprings_2.jpg",
+    "date": "2026-12-27"
   }
 ]
