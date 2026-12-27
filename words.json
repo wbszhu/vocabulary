@@ -80,5 +80,22 @@
     "image_credit": "Marion Post Wolcott / Wikimedia Commons, Public domain",
     "image_source": "https://commons.wikimedia.org/wiki/File:Coal_miner_(Polish)._Capels,_West_Virginia.jpg",
     "date": "2026-12-27"
+  },
+  {
+    "word": "gold rush",
+    "phrase": "California's gold rush",
+    "origin": "rush 除了“匆忙、赶”，作名词还指“蜂拥而至、热潮”：很多人同时冲向同一个目标。同类说法：the Christmas rush（圣诞购物潮）、rush hour（高峰时段）。",
+    "ipa": "/ˈɡoʊld rʌʃ/",
+    "pos": "n.",
+    "meaning": "淘金热：大批人涌向新发现金矿的地方",
+    "phrase_meaning": "加州淘金热（1848 年发现黄金后开始）",
+    "example": "California's gold rush drew some 300,000 people to the state.",
+    "example_zh": "加州淘金热吸引了约三十万人来到该州。",
+    "note": "1849 年涌入的淘金者叫 forty-niners，旧金山 49 人队的队名由此而来。也可引申为对新机会的一窝蜂追逐，如 the AI gold rush。相关词：miner（淘金者）、gulch（淘金的沟谷）。",
+    "image": "images/gold_rush.jpg",
+    "image_caption": "1850 年加州淘金热中的淘金者",
+    "image_credit": "作者不详 / Wikimedia Commons, Public domain",
+    "image_source": "https://commons.wikimedia.org/wiki/File:1850_Woman_and_Men_in_California_Gold_Rush.jpg",
+    "date": "2026-12-27"
   }
 ]
