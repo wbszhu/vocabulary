@@ -5,6 +5,10 @@ Usage: python3 build_pdf.py
 
 vocabulary.html  self-contained (images + audio embedded); clicking a speaker
                  plays the pronunciation in place, offline, without navigation.
+                 Opens in review mode: words that are due are shown with the
+                 meaning hidden; after self-grading, the next review date is
+                 scheduled at growing intervals. Progress is kept per browser
+                 in localStorage. index.html is the same page for GitHub Pages.
 vocabulary.pdf   static copy rendered by headless Chrome; PDF viewers such as
                  WPS cannot play embedded audio, so its speakers stay as links
                  to the online audio.
@@ -70,6 +74,38 @@ a.spk.on { background: #1d5fd1; color: #fff; }
 @media screen { body { max-width: 190mm; margin: 10mm auto; padding: 0 5mm; } a.spk { cursor: pointer; } }
 .note { font-size: 9.5pt; color: #52606d; }
 .date { font-size: 8pt; color: #9aa5b1; margin-top: 1.5mm; }
+.prompt, #bar, #status, #actions { display: none; }
+@media screen {
+  .sub { display: none; }
+  #bar { display: flex; gap: 2mm; margin: 3mm 0; }
+  #bar button { flex: 1; padding: 2.5mm; border: 1px solid #bcccdc; background: #fff;
+                border-radius: 2mm; font: inherit; color: #52606d; }
+  #bar button.sel { background: #1d5fd1; border-color: #1d5fd1; color: #fff; }
+  #status { display: block; color: #52606d; font-size: 10pt; margin-bottom: 4mm; }
+  body.review .card { display: none; }
+  body.review .card.current { display: flex; }
+  .card.masked .pic, .card.masked .meaning, .card.masked .origin, .card.masked .phrase,
+  .card.masked .ex, .card.masked .note, .card.masked .date { display: none; }
+  .card.masked .prompt { display: block; margin-top: 3mm; }
+  .prompt .q { color: #52606d; font-size: 10pt; }
+  .prompt .sent { font-family: Georgia, serif; font-size: 14pt; margin-top: 2mm; }
+  .prompt mark { background: #ffe8a3; padding: 0 1mm; border-radius: 1mm; }
+  body.review #actions.show { display: flex; gap: 3mm; position: sticky; bottom: 0;
+        background: #fff; padding: 3mm 0 calc(3mm + env(safe-area-inset-bottom)); }
+  #actions button { flex: 1; padding: 4mm 2mm; border: 0; border-radius: 2.5mm;
+                    font: inherit; font-size: 12pt; color: #fff; background: #1d5fd1; }
+  #actions #btn-no { background: #d64545; }
+  #actions #btn-yes { background: #2f9e5b; }
+  #actions button[hidden] { display: none; }
+}
+@media screen and (max-width: 640px) {
+  body { margin: 4mm auto; padding: 0 4mm; }
+  .card { flex-direction: column; gap: 3mm; padding: 4mm; }
+  .pic { flex: none; }
+  .pic img { width: 100%; height: auto; aspect-ratio: 3 / 2; }
+  a.spk { width: 11mm; height: 11mm; }
+  .phrase a.spk { width: 9mm; height: 9mm; }
+}
 """
 
 
@@ -84,9 +120,74 @@ document.querySelectorAll('a.spk').forEach(function (a) {
     audio.play().catch(function (err) { a.dataset.error = String(err); });
   });
 });
-if (location.hash === '#selftest') {
-  document.querySelectorAll('a.spk').forEach(function (a) { a.click(); });
-}
+
+// ---- spaced-repetition review; progress lives in this browser only ----
+(function () {
+  var KEY = 'vocab-srs-v1';
+  var STEPS = [1, 3, 7, 14, 30, 60, 120];  // days until the next review
+  function iso(d) {
+    return d.getFullYear() + '-' + ('0' + (d.getMonth() + 1)).slice(-2) + '-' + ('0' + d.getDate()).slice(-2);
+  }
+  function addDays(n) { var d = new Date(); d.setDate(d.getDate() + n); return iso(d); }
+  var store = {};
+  try { store = JSON.parse(localStorage.getItem(KEY)) || {}; } catch (err) { store = {}; }
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (err) {} }
+
+  var today = iso(new Date());
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.card'));
+  function dueDate(c) { var s = store[c.dataset.word]; return s ? s.due : today; }
+  var queue = cards.filter(function (c) { return dueDate(c) <= today; })
+                   .sort(function (x, y) { return dueDate(x) < dueDate(y) ? -1 : 1; });
+  var total = queue.length, revealed = false, mode = total ? 'review' : 'all';
+
+  var $ = function (id) { return document.getElementById(id); };
+  function nextDue() {
+    var dates = cards.map(dueDate).filter(function (d) { return d > today; }).sort();
+    return dates.length ? ' 下次复习：' + dates[0] + '。' : '';
+  }
+  function render() {
+    cards.forEach(function (c) { c.classList.remove('current', 'masked'); });
+    document.body.classList.toggle('review', mode === 'review');
+    $('tab-review').classList.toggle('sel', mode === 'review');
+    $('tab-all').classList.toggle('sel', mode === 'all');
+    $('tab-review').textContent = '复习（' + queue.length + '）';
+    $('tab-all').textContent = '全部单词（' + cards.length + '）';
+    var active = mode === 'review' && queue.length > 0;
+    $('actions').classList.toggle('show', active);
+    if (mode === 'all') {
+      $('status').textContent = (queue.length ? '有 ' + queue.length + ' 个单词待复习。' : '今天没有待复习的单词。') + nextDue();
+    } else if (!active) {
+      $('status').textContent = (total ? '今天的复习完成了，共 ' + total + ' 个。' : '今天没有待复习的单词。') + nextDue();
+    } else {
+      queue[0].classList.add('current');
+      if (!revealed) queue[0].classList.add('masked');
+      $('status').textContent = '先自己回想，再看答案。还剩 ' + queue.length + ' 个。';
+      $('btn-show').hidden = revealed;
+      $('btn-no').hidden = $('btn-yes').hidden = !revealed;
+    }
+  }
+  function grade(ok) {
+    var c = queue.shift(), w = c.dataset.word, s = store[w] || { level: 0 };
+    if (ok) {
+      var lvl = c.dataset.missed ? 0 : Math.min(s.level || 0, STEPS.length - 1);
+      store[w] = { level: Math.min(lvl + 1, STEPS.length - 1), due: addDays(STEPS[lvl]) };
+    } else {  // forgotten: interval resets and the card comes back in this session
+      c.dataset.missed = '1';
+      store[w] = { level: 0, due: today };
+      queue.push(c);
+    }
+    save();
+    revealed = false;
+    render();
+    window.scrollTo(0, 0);
+  }
+  $('tab-review').onclick = function () { mode = 'review'; revealed = false; render(); };
+  $('tab-all').onclick = function () { mode = 'all'; render(); };
+  $('btn-show').onclick = function () { revealed = true; render(); };
+  $('btn-no').onclick = function () { grade(false); };
+  $('btn-yes').onclick = function () { grade(true); };
+  render();
+})();
 """
 
 
@@ -166,10 +267,16 @@ def card(w):
     origin = ""
     if w.get("origin"):
         origin = f'<div class="origin"><span class="tag">已知词 → 新用法</span>{e(w["origin"])}</div>'
+    sentence = w.get("source") or w.get("example") or w.get("phrase") or w["word"]
+    marked = re.sub(rf"\b({re.escape(e(w['word']))})\b", r"<mark>\1</mark>", e(sentence), flags=re.I)
+    prompt = (
+        f'<div class="prompt"><div class="q">这里的 <b>{e(w["word"])}</b> 是什么意思？</div>'
+        f'<div class="sent">{marked}</div></div>'
+    )
     return (
-        f'<div class="card">{pic}<div class="txt">'
+        f'<div class="card" data-word="{e(w["word"])}">{pic}<div class="txt">'
         f'<div class="head"><span class="word">{e(w["word"])}</span>{speaker(w["word"])}'
-        f'<span class="ipa">{e(w.get("ipa"))}</span><span class="pos">{e(w.get("pos"))}</span></div>'
+        f'<span class="ipa">{e(w.get("ipa"))}</span><span class="pos">{e(w.get("pos"))}</span></div>{prompt}'
         f'<div class="meaning">{e(w.get("meaning"))}</div>'
         f"{origin}{phrase}{example}{note}"
         f'<div class="date">记录于 {e(w.get("date"))}</div>'
@@ -182,9 +289,15 @@ def main():
     body = "\n".join(card(w) for w in words)
     page = (
         '<!doctype html><html lang="zh"><head><meta charset="utf-8">'
+        '<meta name="viewport" content="width=device-width, initial-scale=1">'
         f"<title>单词本</title><style>{CSS}</style></head><body>"
         f'<h1>单词本</h1><div class="sub">共 {len(words)} 词 · 点击喇叭图标播放发音</div>'
-        f"{body}<script>{JS}</script></body></html>"
+        '<div id="bar"><button id="tab-review"></button><button id="tab-all"></button></div>'
+        '<div id="status"></div>'
+        f"{body}"
+        '<div id="actions"><button id="btn-show">显示答案</button>'
+        '<button id="btn-no" hidden>不记得</button><button id="btn-yes" hidden>记得</button></div>'
+        f"<script>{JS}</script></body></html>"
     )
     html_path = HERE / "vocabulary.html"
     pdf_path = HERE / "vocabulary.pdf"
