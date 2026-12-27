@@ -15,5 +15,22 @@
     "image_credit": "FeaturedPics / Wikimedia Commons, CC BY-SA 4.0",
     "image_source": "https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg",
     "date": "2026-12-27"
+  },
+  {
+    "word": "superintendent",
+    "phrase": "superintendent of schools",
+    "origin": "super-（在上面）+ intend（拉丁语 intendere，把注意力指向）+ -ent（……的人）= 在上面盯着的人。同样逻辑的词：supervisor（super + vis 看）。",
+    "ipa": "/ˌsuːpərɪnˈtendənt/",
+    "pos": "n.",
+    "meaning": "主管；负责人；监督人。常见三种具体含义：① 美国学区总监 ② 美国住宅楼的大楼管理员（口语简称 super）③ 英国及英联邦警察的警司",
+    "phrase_meaning": "学区总监（一个学区所有公立学校的最高行政负责人）",
+    "example": "The superintendent announced that all schools in the district would be closed on Friday.",
+    "example_zh": "学区总监宣布，该学区所有学校周五停课。",
+    "note": "具体指什么要看语境：学校语境指学区总监；租房语境指大楼管理员（Call the super.）；警察语境指警司。",
+    "image": "images/superintendent.jpg",
+    "image_caption": "洛杉矶联合学区总监办公室的门牌",
+    "image_credit": "lewisha1990 / Wikimedia Commons, CC BY 2.0",
+    "image_source": "https://commons.wikimedia.org/wiki/File:LAUSD_Superintendent_office_sign,_2009.jpg",
+    "date": "2026-12-27"
   }
 ]
