@@ -63,5 +63,22 @@
     "image_credit": "Clinton & Charles Robertson / Wikimedia Commons, CC BY 2.0",
     "image_source": "https://commons.wikimedia.org/wiki/File:Texas_Longhorn_Steer_Rocksprings_2.jpg",
     "date": "2026-12-27"
+  },
+  {
+    "word": "miner",
+    "phrase": "coal miner",
+    "origin": "mine（n. 矿、矿井；v. 开采）+ -er（……的人）= 采矿的人。这里的 mine 不是“我的”。",
+    "ipa": "/ˈmaɪnər/",
+    "pos": "n.",
+    "meaning": "矿工；采矿者",
+    "phrase_meaning": "煤矿工人",
+    "example": "His grandfather worked as a coal miner for forty years.",
+    "example_zh": "他的祖父当了四十年煤矿工人。",
+    "note": "gold miner：淘金者。加密货币语境里指“挖矿者”或矿机（a Bitcoin miner）。同音词 minor（较小的；未成年人）发音完全相同，靠语境区分。",
+    "image": "images/miner.jpg",
+    "image_caption": "1938 年美国西弗吉尼亚州的一名 coal miner",
+    "image_credit": "Marion Post Wolcott / Wikimedia Commons, Public domain",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Coal_miner_(Polish)._Capels,_West_Virginia.jpg",
+    "date": "2026-12-27"
   }
 ]
