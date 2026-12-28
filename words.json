@@ -317,5 +317,22 @@
     "image_credit": "Staff Sgt. Angela Stafford, U.S. Air Force / Wikimedia Commons, Public domain",
     "image_source": "https://commons.wikimedia.org/wiki/File:HMMWV_Tracer_Fire_dark.JPEG",
     "date": "2026-12-27"
+  },
+  {
+    "word": "tincture",
+    "phrase": "tincture of iodine",
+    "origin": "来自拉丁语 tinctura（染色），与 tint（色调）、tinge（淡淡的色彩、一丝）同源。本义是“染上的颜色”：药物成分“染”进酒精里就成了酊剂。",
+    "ipa": "/ˈtɪŋktʃər/",
+    "pos": "n.",
+    "meaning": "① 酊剂、药酒：把药物或草药成分溶在酒精里制成的液体，通常按滴使用 ② 书面语：一丝、少许（色彩或意味）",
+    "phrase_meaning": "碘酒、碘酊",
+    "example": "She put a few drops of the herbal tincture in a glass of water.",
+    "example_zh": "她往一杯水里滴了几滴草药酊剂。",
+    "note": "书面义例：a tincture of sadness（一丝哀伤）。游戏里常作恢复类药剂的名称，和 potion 类似。相关词：medic、wound、amber（图中药瓶正是琥珀色）。",
+    "image": "images/tincture.jpg",
+    "image_caption": "老式药房的药瓶：标签上的 Tinct. / Tinctura 就是 tincture",
+    "image_credit": "FaceMePLS / Wikimedia Commons, CC BY 2.0",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Apothekersflessen_-_Flickr_-_FaceMePLS.jpg",
+    "date": "2026-12-27"
   }
 ]
