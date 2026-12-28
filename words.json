@@ -538,5 +538,21 @@
     "image_credit": "Jpatokal（已加边框）/ Wikimedia Commons, CC BY-SA 4.0",
     "image_source": "https://commons.wikimedia.org/wiki/File:Toshogu_Three_Monkeys_Restored_2024_Crop.jpg",
     "date": "2026-12-28"
+  },
+  {
+    "word": "assassin",
+    "phrase": "a hired assassin",
+    "ipa": "/əˈsæsɪn/",
+    "pos": "n.",
+    "meaning": "刺客、暗杀者：出于政治目的或受人雇用，有预谋地杀害特定目标（通常是重要人物）的人",
+    "phrase_meaning": "受雇的杀手",
+    "example": "The president was shot by a lone assassin.",
+    "example_zh": "总统被一名单独行动的刺客枪击。",
+    "note": "同根词：assassinate（v. 暗杀）、assassination（n. 暗杀事件）。character assassination：人格诋毁、抹黑。killer / murderer 泛指杀人者；hitman 是口语，专指黑帮雇用的职业杀手。词源来自阿拉伯语，原指中世纪一个以暗杀著称的教派。游戏里常与 ally（盟友）相对。",
+    "image": "images/assassin.jpg",
+    "image_caption": "1865 年林肯遇刺：assassin 从背后举枪（约 1900 年的幻灯片画）",
+    "image_credit": "作者不详，Adam Cuerden 修复（已裁剪）/ Wikimedia Commons, Public domain",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Lincoln_assassination_slide_c1900_-_Restoration.jpg",
+    "date": "2026-12-28"
   }
 ]
