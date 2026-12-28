@@ -418,5 +418,39 @@
     "image_credit": "卢浮宫藏古罗马浮雕 / Wikimedia Commons, Public domain",
     "image_source": "https://commons.wikimedia.org/wiki/File:Suovetaurile_Louvre.jpg",
     "date": "2026-12-27"
+  },
+  {
+    "word": "wire",
+    "phrase": "down to the wire",
+    "origin": "本义是金属丝、电线 → 用电线传送：电汇（wire money）、电讯稿（the wires）→ 藏在身上的窃听器（wear a wire）。习语多来自电话线和赛马终点线。",
+    "ipa": "/ˈwaɪər/",
+    "pos": "n. / v.",
+    "meaning": "n. ① 金属丝；电线、导线 ② 窃听器 ③ 通讯社电讯稿（the wires）。v. ① 给……布线、接线 ② 电汇（钱）",
+    "phrase_meaning": "直到最后一刻（来自赛马终点线上方拉的金属线）",
+    "example": "We got our wires crossed and showed up on different days.",
+    "example_zh": "我们彼此误会了，结果在不同的日子到了场。",
+    "note": "get one's wires crossed：彼此误会（来自电话串线）。barbed wire：带刺铁丝网。trip wire：绊线。wire transfer：电汇。wired：联网的；口语里指亢奋得睡不着。",
+    "image": "images/wire.jpg",
+    "image_caption": "一段生锈的 barbed wire（带刺铁丝网）",
+    "image_credit": "Prosthetic Head / Wikimedia Commons, CC BY-SA 4.0",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Rusted_barbed_wire.jpg",
+    "date": "2026-12-27"
+  },
+  {
+    "word": "fatally",
+    "phrase": "fatally flawed",
+    "origin": "fate（命运）→ fatal（致命的；决定命运的）→ fatally（致命地）。",
+    "ipa": "/ˈfeɪtəli/",
+    "pos": "adv.",
+    "meaning": "① 致命地（导致死亡）② 无可挽回地、灾难性地",
+    "phrase_meaning": "有致命缺陷的",
+    "example": "He was fatally wounded in the ambush.",
+    "example_zh": "他在伏击中受了致命伤。",
+    "note": "fatally wounded / injured / shot 表示伤重而死，人最终没有活下来；只是伤得很重用 seriously / critically wounded。相关词：fatality（事故中的死者）、lethal、deadly。",
+    "image": "images/fatally.jpg",
+    "image_caption": "1940 年美国塔科马海峡大桥垮塌：一个 fatally flawed 的设计",
+    "image_credit": "作者不详 / Wikimedia Commons, Public domain",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Tacoma-narrows-bridge-collapse.jpg",
+    "date": "2026-12-27"
   }
 ]
