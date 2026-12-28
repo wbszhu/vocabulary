@@ -334,5 +334,21 @@
     "image_credit": "FaceMePLS / Wikimedia Commons, CC BY 2.0",
     "image_source": "https://commons.wikimedia.org/wiki/File:Apothekersflessen_-_Flickr_-_FaceMePLS.jpg",
     "date": "2026-12-27"
+  },
+  {
+    "word": "gasp",
+    "phrase": "gasp for air",
+    "ipa": "/ɡæsp/",
+    "pos": "v. / n.",
+    "meaning": "v. 因惊讶、疼痛或缺氧而猛地吸一口气；喘着气说。n. 一声抽气、喘息",
+    "phrase_meaning": "大口喘气、上气不接下气",
+    "example": "He let out a gasp of surprise when he opened the box.",
+    "example_zh": "打开盒子时，他惊讶地抽了一口气。",
+    "note": "动词例：She gasped when she saw the price.（看到价格时她倒吸了一口气。）the last gasp：最后一口气；最后关头。pant 是连续的急促喘气，gasp 强调突然、短促的一次吸气。",
+    "image": "images/gasp.jpg",
+    "image_caption": "蝶泳选手出水的瞬间张大嘴 gasp for air",
+    "image_credit": "Isiwal / Wikimedia Commons, CC BY-SA 4.0",
+    "image_source": "https://commons.wikimedia.org/wiki/File:40._Schwimmzonen-_und_Mastersmeeting_Enns_2017_100m_Butterfly-9318.jpg",
+    "date": "2026-12-27"
   }
 ]
