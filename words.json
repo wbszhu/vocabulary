@@ -149,5 +149,22 @@
     "image_credit": "George Bellows, Stag at Sharkey's / Wikimedia Commons, Public domain",
     "image_source": "https://commons.wikimedia.org/wiki/File:George_Bellows_(American,_1882-1925)_-_Stag_at_Sharkey%27s_-_1922.1133_-_Cleveland_Museum_of_Art.jpg",
     "date": "2026-12-27"
+  },
+  {
+    "word": "ally",
+    "phrase": "a close ally",
+    "origin": "与 alliance（联盟）、allied（结盟的）同根：结成 alliance 的一方就是 ally。",
+    "ipa": "n. /ˈælaɪ/，v. /əˈlaɪ/",
+    "pos": "n. / v.",
+    "meaning": "n. 盟友；同盟国；支持者（游戏里指友方单位或队友）。v. 结盟，与……联合",
+    "phrase_meaning": "亲密盟友",
+    "example": "During World War II, Britain was a close ally of the United States.",
+    "example_zh": "二战期间，英国是美国的亲密盟友。",
+    "note": "名词重音在前，动词重音在后。复数 allies；大写的 the Allies 特指两次世界大战中的协约国或同盟国。动词例：ally oneself with（与……结盟）。勿与 alley /ˈæli/（小巷）混淆。",
+    "image": "images/ally.jpg",
+    "image_caption": "1945 年雅尔塔会议：丘吉尔、罗斯福、斯大林，二战中的 the Allies",
+    "image_credit": "US government photographer / Wikimedia Commons, Public domain",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Yalta_Conference_(Churchill,_Roosevelt,_Stalin)_(B%26W).jpg",
+    "date": "2026-12-27"
   }
 ]
