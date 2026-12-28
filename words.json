@@ -114,5 +114,22 @@
     "image_credit": "U.S. Department of State / Wikimedia Commons, Public domain",
     "image_source": "https://commons.wikimedia.org/wiki/File:An_Aerial_View_of_the_Za%27atri_Refugee_Camp.jpg",
     "date": "2026-12-27"
+  },
+  {
+    "word": "ambush",
+    "phrase": "lie in ambush",
+    "origin": "来自古法语，本义是“置于树林中”；词里的 bush 与英语 bush（灌木丛）同源。可以记成：躲在灌木丛里等着偷袭。",
+    "ipa": "/ˈæmbʊʃ/",
+    "pos": "n. / v.",
+    "meaning": "伏击；埋伏：事先躲藏起来，趁对方不备突然袭击",
+    "phrase_meaning": "埋伏着",
+    "example": "The soldiers were killed in an ambush on a mountain road.",
+    "example_zh": "士兵们在山路上遭伏击身亡。",
+    "note": "动词例：The convoy was ambushed at dawn.（车队在黎明时遭到伏击。）walk into an ambush：中了埋伏。引申为突然拦住某人发问或发难：Reporters ambushed the senator outside his office.",
+    "image": "images/ambush.jpg",
+    "image_caption": "借草丛掩护接近猎物的母狮",
+    "image_credit": "Gary M. Stolz, U.S. Fish and Wildlife Service / Wikimedia Commons, Public domain",
+    "image_source": "https://commons.wikimedia.org/wiki/File:African_lions_in_hunting.jpg",
+    "date": "2026-12-27"
   }
 ]
