@@ -301,5 +301,21 @@
     "image_credit": "Anders L. Damgaard（已裁剪）/ Wikimedia Commons, CC BY-SA 4.0",
     "image_source": "https://commons.wikimedia.org/wiki/File:Amber2.jpg",
     "date": "2026-12-27"
+  },
+  {
+    "word": "ricochet",
+    "phrase": "ricochet off",
+    "ipa": "/ˈrɪkəʃeɪ/",
+    "pos": "v. / n.",
+    "meaning": "v.（子弹、石块等）击中表面后弹开、反弹。n. 跳弹；弹飞",
+    "phrase_meaning": "从……上弹开",
+    "example": "The bullet hit the rock and the ricochet struck a tree behind him.",
+    "example_zh": "子弹打在岩石上，跳弹击中了他身后的一棵树。",
+    "note": "来自法语，词尾 t 不发音；过去式 ricocheted /ˈrɪkəʃeɪd/。动词例：The bullet ricocheted off the wall.（子弹打在墙上弹开了。）bounce 是一般的弹跳，ricochet 特指高速物体斜着击中硬表面后改变方向飞出。游戏里指攻击弹射到另一个目标。",
+    "image": "images/ricochet.jpg",
+    "image_caption": "夜间射击：右侧向上散开的光迹是击中靶车后 ricochet 的曳光弹",
+    "image_credit": "Staff Sgt. Angela Stafford, U.S. Air Force / Wikimedia Commons, Public domain",
+    "image_source": "https://commons.wikimedia.org/wiki/File:HMMWV_Tracer_Fire_dark.JPEG",
+    "date": "2026-12-27"
   }
 ]
