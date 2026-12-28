@@ -350,5 +350,22 @@
     "image_credit": "Isiwal / Wikimedia Commons, CC BY-SA 4.0",
     "image_source": "https://commons.wikimedia.org/wiki/File:40._Schwimmzonen-_und_Mastersmeeting_Enns_2017_100m_Butterfly-9318.jpg",
     "date": "2026-12-27"
+  },
+  {
+    "word": "bullet",
+    "phrase": "bite the bullet",
+    "origin": "来自法语 boulette（小球）。子弹 → 列表前的小圆点（bullet point）→ 像子弹一样快（bullet train）。很多习语把子弹比作危险或难关。",
+    "ipa": "/ˈbʊlɪt/",
+    "pos": "n.",
+    "meaning": "① 子弹、弹头 ② 列表每项前的小圆点；一条要点（bullet point）",
+    "phrase_meaning": "咬紧牙关，硬着头皮去做不得不做的事",
+    "example": "I decided to bite the bullet and tell her the truth.",
+    "example_zh": "我决定硬着头皮把真相告诉她。",
+    "note": "其他习语：dodge a bullet（躲过一劫）；silver bullet（灵丹妙药，常用于否定：There is no silver bullet.）；take a bullet for someone（替某人挡子弹）。bullet train：高速列车。bulletproof：防弹的。严格说 bullet 只指弹头，整发子弹叫 cartridge 或 round。相关词：ricochet、wound。",
+    "image": "images/bullet.jpg",
+    "image_caption": "几种步枪 bullet（弹头）及其剖面",
+    "image_credit": "Bouterolle / Wikimedia Commons, CC BY-SA 3.0",
+    "image_source": "https://commons.wikimedia.org/wiki/File:GP11_coupe.JPG",
+    "date": "2026-12-27"
   }
 ]
