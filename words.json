@@ -367,5 +367,22 @@
     "image_credit": "Bouterolle / Wikimedia Commons, CC BY-SA 3.0",
     "image_source": "https://commons.wikimedia.org/wiki/File:GP11_coupe.JPG",
     "date": "2026-12-27"
+  },
+  {
+    "word": "badger",
+    "phrase": "badger someone into doing",
+    "origin": "动词义来自旧时“纵狗斗獾”的活动：狗不停地围攻獾 → 纠缠不休、一再催逼。",
+    "ipa": "/ˈbædʒər/",
+    "pos": "n. / v.",
+    "meaning": "n. 獾：穴居的夜行哺乳动物，脸上有黑白条纹。v. 纠缠、烦扰，一再催逼",
+    "phrase_meaning": "缠得某人只好去做某事",
+    "example": "Stop trying to badger me into going.",
+    "example_zh": "别再缠着我去了。",
+    "note": "名词例：A badger had dug a hole under the fence.（一只獾在篱笆下挖了个洞。）honey badger：蜜獾。大写的 Badger 可能是专名：威斯康星州别称 the Badger State，威斯康星大学校队叫 Badgers；也常作游戏角色或代号名。",
+    "image": "images/badger.jpg",
+    "image_caption": "一只欧洲 badger（獾），脸上有标志性的黑白条纹",
+    "image_credit": "Charles J. Sharp / Wikimedia Commons, CC BY-SA 4.0",
+    "image_source": "https://commons.wikimedia.org/wiki/File:European_badger_(Meles_meles_taxus)_Drenthe.jpg",
+    "date": "2026-12-27"
   }
 ]
