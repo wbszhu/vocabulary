@@ -217,5 +217,21 @@
     "image_credit": "作者不详 / Wikimedia Commons, Public domain",
     "image_source": "https://commons.wikimedia.org/wiki/File:Medics-p013020.jpg",
     "date": "2026-12-27"
+  },
+  {
+    "word": "Grenada",
+    "phrase": "the invasion of Grenada",
+    "ipa": "/ɡrəˈneɪdə/",
+    "pos": "专有名词",
+    "meaning": "格林纳达：加勒比海东南部的岛国，首都 St. George's（圣乔治）",
+    "phrase_meaning": "1983 年美国出兵格林纳达",
+    "example": "Grenada is a small island country in the Caribbean, known for its nutmeg.",
+    "example_zh": "格林纳达是加勒比海的一个小岛国，以肉豆蔻闻名。",
+    "note": "别称 the Spice Isle（香料之岛）。易混：Granada /ɡrəˈnɑːdə/ 是西班牙南部城市格拉纳达；grenade /ɡrəˈneɪd/ 是手榴弹。",
+    "image": "images/grenada.jpg",
+    "image_caption": "格林纳达首都 St. George's 的内港",
+    "image_credit": "Boltique / Wikimedia Commons, CC BY-SA 3.0",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Grenada_Saint_George%27s_Inner_Harbour.JPG",
+    "date": "2026-12-27"
   }
 ]
