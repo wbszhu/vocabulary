@@ -503,5 +503,23 @@
     "image_credit": "Saffron Blaze / Wikimedia Commons, CC BY-SA 3.0",
     "image_source": "https://commons.wikimedia.org/wiki/File:3Falls_Niagara.jpg",
     "date": "2026-12-28"
+  },
+  {
+    "word": "mob",
+    "phrase": "mob boss",
+    "source": "mob-ruled",
+    "origin": "mob 是拉丁语 mobile vulgus（易变的群众）的缩略，与 mobile（可移动的）同源：容易被煽动的人群 → 暴民 → 成帮结伙的犯罪集团。",
+    "ipa": "/mɑːb/",
+    "pos": "n. / v.",
+    "meaning": "n. ① 暴民；乱哄哄的人群 ② 黑帮、犯罪集团（the Mob 尤指美国黑手党）③ 游戏里的怪物、敌方单位。v. 蜂拥围住、围攻",
+    "phrase_meaning": "黑帮老大",
+    "example": "In the 1940s, the town was run by the mob.",
+    "example_zh": "20 世纪 40 年代，这个小镇由黑帮掌控。",
+    "note": "mob-ruled：被黑帮统治的（mob + ruled 被统治）。注意固定短语 mob rule 通常指“暴民统治”，要看上下文区分。mobster：黑帮成员。flash mob：快闪。动词例：The singer was mobbed by fans.（歌手被粉丝团团围住。）",
+    "image": "images/mob.jpg",
+    "image_caption": "1930 年的 Al Capone：美国禁酒时期最著名的 mob boss",
+    "image_credit": "FBI Chicago Bureau / Wide World Photos（已裁剪）/ Wikimedia Commons, Public domain",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Al_Capone_in_1930_(manually_dusted).jpg",
+    "date": "2026-12-28"
   }
 ]
