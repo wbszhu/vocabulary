@@ -183,5 +183,22 @@
     "image_credit": "bristolian / Wikimedia Commons, CC BY 4.0",
     "image_source": "https://commons.wikimedia.org/wiki/File:Talpa_europaea_I.jpg",
     "date": "2026-12-27"
+  },
+  {
+    "word": "suture",
+    "phrase": "suture a wound",
+    "origin": "来自拉丁语 sutura（缝），与英语 sew（缝纫）同源。可以记成：医学上的 sew。",
+    "ipa": "/ˈsuːtʃər/",
+    "pos": "n. / v.",
+    "meaning": "n.（外科）缝线；缝合处，缝的一针。v. 缝合（伤口）。解剖学上还指骨缝，尤指颅骨之间的接缝",
+    "phrase_meaning": "缝合伤口",
+    "example": "The surgeon closed the cut with a single suture.",
+    "example_zh": "外科医生只缝了一针就把伤口合上了。",
+    "note": "日常说“缝了几针”用 stitches，suture 是医学上的正式用语。动词例：The surgeon sutured the incision.（外科医生缝合了切口。）cranial sutures：颅缝。相关词：wound（伤口）。",
+    "image": "images/suture.jpg",
+    "image_caption": "外科用的 suture：一根带弯针的缝线",
+    "image_credit": "Werneuchen / Wikimedia Commons, Public domain",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Atraumatisches_Nahtmaterial_17.JPG",
+    "date": "2026-12-27"
   }
 ]
