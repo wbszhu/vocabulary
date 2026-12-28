@@ -200,5 +200,22 @@
     "image_credit": "Werneuchen / Wikimedia Commons, Public domain",
     "image_source": "https://commons.wikimedia.org/wiki/File:Atraumatisches_Nahtmaterial_17.JPG",
     "date": "2026-12-27"
+  },
+  {
+    "word": "medic",
+    "phrase": "combat medic",
+    "origin": "与 medical（医学的）、medicine（医学、药）同根，可以看作它们的“人”的形式。",
+    "ipa": "/ˈmedɪk/",
+    "pos": "n.",
+    "meaning": "① 医护兵、卫生员（战场上负责急救的士兵）② 急救人员、医务人员 ③ 英式口语：医生或医学生。游戏里指负责治疗队友的角色",
+    "phrase_meaning": "战地医护兵",
+    "example": "A medic rushed over to treat the wounded soldier.",
+    "example_zh": "一名医护兵冲过去救治那名受伤的士兵。",
+    "note": "战场上喊 “Medic!” 就是在叫医护兵。相关词：paramedic（随救护车出诊的急救员）、wound（伤口）、suture（缝合）。",
+    "image": "images/medic.jpg",
+    "image_caption": "1944 年诺曼底战役中救治伤员的美军 medics（头盔和臂章上有红十字）",
+    "image_credit": "作者不详 / Wikimedia Commons, Public domain",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Medics-p013020.jpg",
+    "date": "2026-12-27"
   }
 ]
