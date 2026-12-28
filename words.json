@@ -233,5 +233,22 @@
     "image_credit": "Boltique / Wikimedia Commons, CC BY-SA 3.0",
     "image_source": "https://commons.wikimedia.org/wiki/File:Grenada_Saint_George%27s_Inner_Harbour.JPG",
     "date": "2026-12-27"
+  },
+  {
+    "word": "amalgam",
+    "phrase": "an amalgam of",
+    "origin": "本义是化学上的汞合金：把不同金属融为一体 → 引申为不同事物的混合体。同根动词 amalgamate（合并、融合）。",
+    "ipa": "/əˈmælɡəm/",
+    "pos": "n.",
+    "meaning": "① 混合物、结合体（由不同成分融合成的整体，书面语）② 汞合金、汞齐（如补牙用的银汞合金）",
+    "phrase_meaning": "……的混合体",
+    "example": "The city's culture is an amalgam of Spanish, African, and Caribbean influences.",
+    "example_zh": "这座城市的文化是西班牙、非洲和加勒比影响的混合体。",
+    "note": "近义：blend、mixture、fusion；amalgam 更正式，强调各成分已融成一个整体。dental amalgam：补牙用的银汞合金。名词 amalgamation：合并。",
+    "image": "images/amalgam.jpg",
+    "image_caption": "臼齿上的银色补牙材料就是 dental amalgam（银汞合金）",
+    "image_credit": "Kauzio / Wikimedia Commons, Public domain",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Filling.jpg",
+    "date": "2026-12-27"
   }
 ]
