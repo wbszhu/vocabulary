@@ -166,5 +166,22 @@
     "image_credit": "US government photographer / Wikimedia Commons, Public domain",
     "image_source": "https://commons.wikimedia.org/wiki/File:Yalta_Conference_(Churchill,_Roosevelt,_Stalin)_(B%26W).jpg",
     "date": "2026-12-27"
+  },
+  {
+    "word": "mole",
+    "phrase": "whack-a-mole",
+    "origin": "“内鬼”义来自“鼹鼠”：在地下暗中打洞 → 潜伏在组织内部的人。“痣”和化学里的“摩尔”与鼹鼠没有词源关系，只是同形。",
+    "ipa": "/moʊl/",
+    "pos": "n.",
+    "meaning": "① 鼹鼠 ② 内鬼、卧底（长期潜伏在组织内部泄密的人）③ 痣 ④ 摩尔（化学中物质的量的单位）",
+    "phrase_meaning": "打地鼠游戏；比喻问题此起彼伏，解决一个又冒出一个",
+    "example": "The agency suspected there was a mole inside its headquarters.",
+    "example_zh": "该机构怀疑总部内部有内鬼。",
+    "note": "其他义例：Moles have dug up the lawn.（鼹鼠把草坪拱坏了。）She has a mole on her cheek.（她脸颊上有颗痣。）墨西哥菜里的 mole 酱读作 /ˈmoʊleɪ/，发音不同。",
+    "image": "images/mole.jpg",
+    "image_caption": "一只欧洲鼹鼠：用大爪子在地下打洞",
+    "image_credit": "bristolian / Wikimedia Commons, CC BY 4.0",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Talpa_europaea_I.jpg",
+    "date": "2026-12-27"
   }
 ]
