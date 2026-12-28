@@ -284,5 +284,22 @@
     "image_credit": "Harrison Weir（约 1880 年，已裁剪）/ Wikimedia Commons, Public domain",
     "image_source": "https://commons.wikimedia.org/wiki/File:Lookoutboy.jpg",
     "date": "2026-12-27"
+  },
+  {
+    "word": "amber",
+    "phrase": "Amber Alert",
+    "origin": "本义是琥珀（远古树脂形成的化石）→ 由它的颜色引申为琥珀色、橙黄色 → 英式英语里指交通信号的黄灯。",
+    "ipa": "/ˈæmbər/",
+    "pos": "n. / adj.",
+    "meaning": "① 琥珀 ② 琥珀色（的）、橙黄色（的）③ 英式：交通信号的黄灯",
+    "phrase_meaning": "（美国）儿童失踪紧急警报，会推送到手机和公路电子屏",
+    "example": "The ant was perfectly preserved in a piece of amber.",
+    "example_zh": "这只蚂蚁被完好地保存在一块琥珀里。",
+    "note": "颜色义例：amber eyes（琥珀色的眼睛）。英式 The light turned amber.（变黄灯了），美式说 yellow light。分子生物学：amber codon 指终止密码子 UAG。Amber 也是常见女性名。",
+    "image": "images/amber.jpg",
+    "image_caption": "包裹着一只蚂蚁的波罗的海 amber",
+    "image_credit": "Anders L. Damgaard（已裁剪）/ Wikimedia Commons, CC BY-SA 4.0",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Amber2.jpg",
+    "date": "2026-12-27"
   }
 ]
