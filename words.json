@@ -401,5 +401,22 @@
     "image_credit": "C. MacMillan / Wikimedia Commons, CC BY 2.5",
     "image_source": "https://commons.wikimedia.org/wiki/File:BC_eye.jpg",
     "date": "2026-12-27"
+  },
+  {
+    "word": "sacrifice",
+    "phrase": "make a sacrifice",
+    "origin": "sacr-（神圣，同 sacred）+ -fice（拉丁语 facere，做）= 使之成为神圣之物，即“献祭” → 引申为一般意义上的“牺牲”。",
+    "ipa": "/ˈsækrɪfaɪs/",
+    "pos": "n. / v.",
+    "meaning": "① 牺牲：为更重要的目标放弃有价值的东西 ② 献祭；祭品",
+    "phrase_meaning": "做出牺牲",
+    "example": "She made many sacrifices to put her children through college.",
+    "example_zh": "为了供孩子们读完大学，她做出了许多牺牲。",
+    "note": "sacrifice A for B：为 B 牺牲 A。游戏：主动放弃己方单位或卡牌以换取效果。国际象棋：弃子（a queen sacrifice 弃后）。棒球：sacrifice fly / bunt（牺牲打）。",
+    "image": "images/sacrifice.jpg",
+    "image_caption": "古罗马浮雕：人们牵着猪、羊、牛去向战神献祭（sacrifice 的本义）",
+    "image_credit": "卢浮宫藏古罗马浮雕 / Wikimedia Commons, Public domain",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Suovetaurile_Louvre.jpg",
+    "date": "2026-12-27"
   }
 ]
