@@ -267,5 +267,22 @@
     "image_credit": "Philpottm / Wikimedia Commons, CC BY-SA 4.0",
     "image_source": "https://commons.wikimedia.org/wiki/File:Marcus_Thames_Tigers_2007.jpg",
     "date": "2026-12-27"
+  },
+  {
+    "word": "foresight",
+    "phrase": "have the foresight to",
+    "origin": "fore-（在前、预先）+ sight（看）= 提前看到。同前缀的词：foresee（预见）、forecast（预报）、foretell（预言）。",
+    "ipa": "/ˈfɔːrsaɪt/",
+    "pos": "n.",
+    "meaning": "先见之明；远见：事先预见将来的需要或问题并提前准备的能力",
+    "phrase_meaning": "有远见地（做了某事）",
+    "example": "She had the foresight to back up her files before the computer crashed.",
+    "example_zh": "她有先见之明，在电脑崩溃前备份了文件。",
+    "note": "不可数名词。lack of foresight：缺乏远见。反义词 hindsight（后见之明），常见于 in hindsight（事后看来）。",
+    "image": "images/foresight.jpg",
+    "image_caption": "桅杆上的瞭望员手搭凉棚向前方远望",
+    "image_credit": "Harrison Weir（约 1880 年，已裁剪）/ Wikimedia Commons, Public domain",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Lookoutboy.jpg",
+    "date": "2026-12-27"
   }
 ]
