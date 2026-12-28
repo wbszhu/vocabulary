@@ -384,5 +384,22 @@
     "image_credit": "Charles J. Sharp / Wikimedia Commons, CC BY-SA 4.0",
     "image_source": "https://commons.wikimedia.org/wiki/File:European_badger_(Meles_meles_taxus)_Drenthe.jpg",
     "date": "2026-12-27"
+  },
+  {
+    "word": "compel",
+    "phrase": "feel compelled to",
+    "origin": "com-（加强语气）+ pel（拉丁语 pellere，推、驱赶）= 用力推着走。同词根：propel（向前推，推进）、expel（推出去，开除）、repel（推回去，击退）、dispel（驱散）。",
+    "ipa": "/kəmˈpel/",
+    "pos": "v.",
+    "meaning": "强迫、迫使：用权力、法律、压力或情势使某人不得不做某事。过去式 compelled",
+    "phrase_meaning": "觉得不得不（做某事）",
+    "example": "The law compels employers to provide safe working conditions.",
+    "example_zh": "法律强制雇主提供安全的工作条件。",
+    "note": "同根词：compelling（令人信服的；引人入胜的）、compulsory（强制的、必修的）、compulsion（强迫；难以抑制的冲动）。force 最通用，compel 更正式，强调权威或情势使人别无选择。",
+    "image": "images/compel.jpg",
+    "image_caption": "牧羊犬用眼神逼着羊群移动：compel 的词根本义就是“驱赶”",
+    "image_credit": "C. MacMillan / Wikimedia Commons, CC BY 2.5",
+    "image_source": "https://commons.wikimedia.org/wiki/File:BC_eye.jpg",
+    "date": "2026-12-27"
   }
 ]
