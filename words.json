@@ -521,5 +521,22 @@
     "image_credit": "FBI Chicago Bureau / Wide World Photos（已裁剪）/ Wikimedia Commons, Public domain",
     "image_source": "https://commons.wikimedia.org/wiki/File:Al_Capone_in_1930_(manually_dusted).jpg",
     "date": "2026-12-28"
+  },
+  {
+    "word": "triad",
+    "phrase": "a triad of",
+    "origin": "tri-（三）+ -ad（表示“一组”）= 三个一组。同后缀：dyad（二元组、一对）、tetrad（四个一组）。",
+    "ipa": "/ˈtraɪæd/",
+    "pos": "n.",
+    "meaning": "① 三个一组、三位一体、三元组 ② 三合会（华人黑帮组织，常作 the Triads）③ 音乐：三和弦",
+    "phrase_meaning": "三个……的组合；（医学）……三联征",
+    "example": "Police believe the gang is linked to a Hong Kong triad.",
+    "example_zh": "警方认为这个团伙与香港的一个三合会组织有关。",
+    "note": "nuclear triad：核三位一体（陆基导弹、战略轰炸机、弹道导弹潜艇）。catalytic triad：催化三联体。trio 多指三个人的组合，trinity 带宗教色彩，triad 更书面、偏术语。相关词：mob（美国语境的黑帮）。",
+    "image": "images/triad.jpg",
+    "image_caption": "日本日光东照宫的“三猿”：不听、不说、不看，三个一组就是一个 triad",
+    "image_credit": "Jpatokal（已加边框）/ Wikimedia Commons, CC BY-SA 4.0",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Toshogu_Three_Monkeys_Restored_2024_Crop.jpg",
+    "date": "2026-12-28"
   }
 ]
