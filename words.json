@@ -131,5 +131,23 @@
     "image_credit": "Gary M. Stolz, U.S. Fish and Wildlife Service / Wikimedia Commons, Public domain",
     "image_source": "https://commons.wikimedia.org/wiki/File:African_lions_in_hunting.jpg",
     "date": "2026-12-27"
+  },
+  {
+    "word": "deal",
+    "phrase": "deal a blow",
+    "source": "deal four wounds",
+    "origin": "deal 的核心义是“分发”（deal cards 发牌）。把打击或伤害“分给”对方 = 造成伤害。你熟悉的“交易”“处理（deal with）”是另外的引申方向。",
+    "ipa": "/diːl/",
+    "pos": "v.",
+    "meaning": "给予、造成（打击、伤害）。过去式 dealt /delt/",
+    "phrase_meaning": "给……一击（也常作比喻）",
+    "example": "The scandal dealt a serious blow to his career.",
+    "example_zh": "这桩丑闻给他的事业造成了沉重打击。",
+    "note": "deal four wounds：造成四点伤害。wound /wuːnd/ 伤口、创伤；在桌游和战棋规则里常指伤害点数。同类搭配：deal damage（造成伤害）。",
+    "image": "images/deal.jpg",
+    "image_caption": "拳台上互相 deal blows 的两名拳手（George Bellows，1909 年）",
+    "image_credit": "George Bellows, Stag at Sharkey's / Wikimedia Commons, Public domain",
+    "image_source": "https://commons.wikimedia.org/wiki/File:George_Bellows_(American,_1882-1925)_-_Stag_at_Sharkey%27s_-_1922.1133_-_Cleveland_Museum_of_Art.jpg",
+    "date": "2026-12-27"
   }
 ]
