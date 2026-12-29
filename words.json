@@ -570,5 +570,21 @@
     "image_credit": "Greyfiveys（已裁剪并加边框）/ Wikimedia Commons, CC BY-SA 4.0",
     "image_source": "https://commons.wikimedia.org/wiki/File:Washington_Monument_2022.jpg",
     "date": "2026-12-28"
+  },
+  {
+    "word": "cosmos",
+    "phrase": "our place in the cosmos",
+    "ipa": "/ˈkɑːzmoʊs/",
+    "pos": "n.",
+    "meaning": "① 宇宙：强调宇宙是一个有秩序的整体，常作 the cosmos；② 波斯菊（一种花，又称秋英）",
+    "phrase_meaning": "我们在宇宙中的位置",
+    "example": "Astronomers study the origins of the cosmos.",
+    "example_zh": "天文学家研究宇宙的起源。",
+    "note": "Kosmos 是这个词的德语拼法，也是希腊语 κόσμος 的转写，在英语里基本只见于专名；标准英语拼作 cosmos。universe 是中性通用词；cosmos 更书面，带“和谐有序的体系”的意味，反义是 chaos（混沌）。同根词：cosmic（宇宙的）、cosmology（宇宙学）、cosmonaut（俄罗斯/苏联宇航员）、cosmopolitan（世界性的）、microcosm（缩影）。希腊语本义是“秩序、装饰”，cosmetic（化妆品）也出自这里。",
+    "image": "images/cosmos.jpg",
+    "image_caption": "哈勃超深空场：一小片天区里的上万个星系，the cosmos 的一角",
+    "image_credit": "NASA / ESA（已裁剪）/ Wikimedia Commons, Public domain",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Hubble_ultra_deep_field.jpg",
+    "date": "2026-12-28"
   }
 ]
