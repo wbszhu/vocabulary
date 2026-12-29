@@ -554,5 +554,21 @@
     "image_credit": "作者不详，Adam Cuerden 修复（已裁剪）/ Wikimedia Commons, Public domain",
     "image_source": "https://commons.wikimedia.org/wiki/File:Lincoln_assassination_slide_c1900_-_Restoration.jpg",
     "date": "2026-12-28"
+  },
+  {
+    "word": "monument",
+    "phrase": "a monument to human ingenuity",
+    "ipa": "/ˈmɑːnjumənt/",
+    "pos": "n.",
+    "meaning": "① 纪念碑、纪念建筑：为纪念某人或某事件而建；② 历史遗迹、古迹；③（比喻）丰碑、见证：某种品质或成就的长久证明，常接 to",
+    "phrase_meaning": "人类智慧的丰碑",
+    "example": "A monument was built in memory of the soldiers who died in the war.",
+    "example_zh": "人们修建了一座纪念碑，以纪念在战争中阵亡的士兵。",
+    "note": "派生词：monumental（adj. 巨大的、意义重大的），如 a monumental task（艰巨的任务）、a monumental mistake（天大的错误）。词源是拉丁语 monere（提醒），与 monitor 同源，本义是“使人记起的东西”。memorial 侧重悼念逝者；monument 范围更宽，也可指古迹。首字母大写时多为专名，如 Washington Monument、Monument Valley。",
+    "image": "images/monument.jpg",
+    "image_caption": "华盛顿纪念碑（Washington Monument）：为纪念美国首任总统而建的方尖碑",
+    "image_credit": "Greyfiveys（已裁剪并加边框）/ Wikimedia Commons, CC BY-SA 4.0",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Washington_Monument_2022.jpg",
+    "date": "2026-12-28"
   }
 ]
