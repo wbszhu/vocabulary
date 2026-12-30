@@ -586,5 +586,22 @@
     "image_credit": "NASA / ESA（已裁剪）/ Wikimedia Commons, Public domain",
     "image_source": "https://commons.wikimedia.org/wiki/File:Hubble_ultra_deep_field.jpg",
     "date": "2026-12-28"
+  },
+  {
+    "word": "shower",
+    "phrase": "scattered showers",
+    "origin": "你已认识 shower 的“淋浴”义，但“阵雨”才是本义：古英语 scūr 就指一阵短暂的雨或冰雹。淋浴是后来的引申，shower bath（让水像阵雨一样洒下来的洗浴）出现于 18 世纪末，后来简称 shower。",
+    "ipa": "/ˈʃaʊər/",
+    "pos": "n. / v.",
+    "meaning": "① 阵雨：来得快、停得快、强度变化大的短时降水，天气预报里常用复数 showers；也可指阵雪（snow showers）；② 淋浴、淋浴间；③ 一阵、一大批（落下的东西）：a shower of sparks；④ v. 洒落；大量给予（shower sb with sth）",
+    "phrase_meaning": "零星阵雨、分散性阵雨",
+    "example": "Tomorrow will be mostly cloudy with a few showers in the afternoon.",
+    "example_zh": "明天大部分时间多云，下午有几场阵雨。",
+    "note": "气象上 showers 与 rain 的区别在云的类型：showers 来自对流云（积云、积雨云），范围小、时断时续；rain 来自层状云，范围大、持续时间长、强度稳定。预报常见搭配：scattered showers（零星阵雨）、isolated showers（局地阵雨）、passing showers（过境阵雨）、heavy showers（强阵雨）、showers and thunderstorms（阵雨和雷暴）。同一个“一阵落下”的意象：meteor shower（流星雨）、baby shower（给准妈妈“洒”礼物的派对）、shower sb with praise（对某人赞不绝口）。谚语：April showers bring May flowers.",
+    "image": "images/shower.jpg",
+    "image_caption": "海面上的一场阵雨：雨只从一块云下落下来，四周仍是晴空，这就是 a shower",
+    "image_credit": "NOAA（已缩放）/ Wikimedia Commons, Public domain",
+    "image_source": "https://commons.wikimedia.org/wiki/File:A_rain_shaft_pierces_a_tropical_sunset_as_seen_from_Man-of-War_Bay_-_NOAA.jpg",
+    "date": "2026-12-29"
   }
 ]
