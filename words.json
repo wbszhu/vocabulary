@@ -804,5 +804,21 @@
     "image_credit": "Vincent van Gogh；图片 GoldenArtists（已裁剪）/ Wikimedia Commons, CC BY-SA 4.0",
     "image_source": "https://commons.wikimedia.org/wiki/File:At_Eternity's_Gate_-_Vincent_Van_Gogh.jpg",
     "date": "2026-12-31"
+  },
+  {
+    "word": "crochet",
+    "phrase": "a crochet hook",
+    "ipa": "/kroʊˈʃeɪ/",
+    "pos": "n. / v.",
+    "meaning": "n. 钩针编织；钩针编织品（不可数）；v. 用钩针编织",
+    "phrase_meaning": "钩针",
+    "example": "My grandmother taught me how to crochet.",
+    "example_zh": "我奶奶教会了我钩针编织。",
+    "note": "法语借词，词尾 t 不发音，重音在后；和 ricochet 是同样的 -chet /ʃeɪ/ 读法。变形 crocheted /kroʊˈʃeɪd/、crocheting /kroʊˈʃeɪɪŋ/，t 仍不发音。与 knit 的区别：crochet 用一根带钩的针，knit 用两根棒针。词源是法语 crochet（小钩子），与 crook（钩、弯曲处）同源。",
+    "image": "images/crochet.jpg",
+    "image_caption": "钩针编织（crochet）的白色桌布，衬着红色底布",
+    "image_credit": "Alvesgaspar（已裁剪）/ Wikimedia Commons, CC BY-SA 3.0",
+    "image_source": "https://commons.wikimedia.org/wiki/File:Table-cloth_2008-1.jpg",
+    "date": "2027-01-01"
   }
 ]
